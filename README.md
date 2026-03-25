@@ -11,7 +11,10 @@ This project was developed for educational purposes and as a competitive entry f
 You can test the system at:
 
 👉 **[https://stc.bnp.co.th/](https://stc.bnp.co.th/)**
-
+mock user
+role:admin
+username: admin
+password:1234
 ---
 
 ## 🛠️ Built With
