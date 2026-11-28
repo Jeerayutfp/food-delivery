@@ -6,11 +6,11 @@ This project was developed for educational purposes and as a competitive entry f
 
 ---
 
-## 🌐 Live Demo
+## Live Demo
 
 You can test the system at:
 
-👉 **[https://stc.bnp.co.th/](https://stc.bnp.co.th/)**
+**[https://stc.bnp.co.th/](https://stc.bnp.co.th/)**
 ---
 mock user
 role:admin
@@ -18,7 +18,7 @@ username: admin
 password:1234
 ---
 
-## 🛠️ Built With
+## Built With
 
 * **Backend:** PHP
 * **Database:** SQL
@@ -27,7 +27,7 @@ password:1234
 
 ---
 
-## ✨ Features
+## Features
 
 * **Responsive Design:** Fully compatible with desktops, tablets, and smartphones.
 * **User Management:** Secure login and authentication system.
@@ -36,13 +36,13 @@ password:1234
 
 ---
 
-## 👨‍💻 Developers
+## Developers
 
 * **[Jeerayut Rattanamanee]**
 * **Institution:** [Suphanburi Technical College]
 
 ---
 
-## 📝 License
+## License
 
 This project is developed for educational and competition purposes only.
